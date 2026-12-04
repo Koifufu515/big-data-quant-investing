@@ -429,12 +429,33 @@ def plots(stage,validation,pm,returns,trad,common,importance,winner):
         label="13_ml_strategy_drawdown" if draw else "12_ml_strategy_nav"
         fig.savefig(stage/f"figures/{label}.png")
         plt.close(fig)
+    render_feature_importance(stage,importance,winner)
+
+
+def render_feature_importance(stage,importance,winner):
+    """Render the report chart from stored permutation importance, without fitting models."""
+    labels = {
+        "downside_volatility_60": "60日下行波动率",
+        "volatility_20": "20日波动率",
+        "idiosyncratic_volatility_60": "60日特质波动率",
+        "correlation_60": "60日相关性",
+        "momentum_5": "5日动量",
+        "momentum_60": "60日动量",
+        "max_drawdown_20": "20日最大回撤",
+        "max_drawdown_60": "60日最大回撤",
+        "momentum_20": "20日动量",
+        "volatility_60": "60日波动率",
+        "beta_60": "60日贝塔",
+        "downside_volatility_20": "20日下行波动率",
+    }
     p=importance.loc[importance.record_type.eq("summary")].sort_values("mean_ic_drop")
+    assert p.feature.is_unique and set(p.feature) == set(labels)
+    plt=f.chart_style()
     fig,ax=plt.subplots(figsize=(9,5.5),layout="constrained")
-    ax.barh(p.feature,p.mean_ic_drop,color=palette[0])
-    ax.axvline(0,color=palette[-1],linewidth=.8)
+    ax.barh(p.feature.map(labels),p.mean_ic_drop,color="#21687b")
+    ax.axvline(0,color="#6b7586",linewidth=.8)
     ax.set(title=f"{winner} 样本外置换重要性",ylabel="特征及其横截面排名",xlabel="月均秩 IC 降幅")
-    fig.savefig(stage/"figures/14_ml_feature_importance.png")
+    fig.savefig(stage/"figures/14_ml_feature_importance.png",dpi=360)
     plt.close(fig)
 
 
