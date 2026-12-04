@@ -1,0 +1,145 @@
+﻿stage,feature,window_sessions,definition,information_cutoff,n_rows,n_missing,missing_rate
+all_B,momentum_5,5,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),52000,499,0.009596153846153846
+all_B,momentum_20,20,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,momentum_60,60,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,volatility_20,20,日收益样本标准差,factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,volatility_60,60,日收益样本标准差,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,downside_volatility_20,20,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,downside_volatility_60,60,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,max_drawdown_20,20,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,max_drawdown_60,60,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,beta_60,60,个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,correlation_60,60,同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),52000,4052,0.07792307692307693
+all_B,idiosyncratic_volatility_60,60,带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,momentum_5_rank,5,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),52000,499,0.009596153846153846
+all_B,momentum_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,momentum_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,volatility_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,downside_volatility_20_rank,20,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,downside_volatility_60_rank,60,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,max_drawdown_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),52000,1510,0.029038461538461537
+all_B,max_drawdown_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,beta_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+all_B,correlation_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),52000,4052,0.07792307692307693
+all_B,idiosyncratic_volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),52000,3793,0.0729423076923077
+development_holdout,momentum_5,5,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),5500,0,0.0
+development_holdout,momentum_20,20,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,momentum_60,60,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,volatility_20,20,日收益样本标准差,factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,volatility_60,60,日收益样本标准差,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,downside_volatility_20,20,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,downside_volatility_60,60,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,max_drawdown_20,20,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,max_drawdown_60,60,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,beta_60,60,个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,correlation_60,60,同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,idiosyncratic_volatility_60,60,带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,momentum_5_rank,5,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),5500,0,0.0
+development_holdout,momentum_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,momentum_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,volatility_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,downside_volatility_20_rank,20,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,downside_volatility_60_rank,60,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,max_drawdown_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),5500,34,0.0061818181818181816
+development_holdout,max_drawdown_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,beta_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,correlation_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+development_holdout,idiosyncratic_volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),5500,174,0.031636363636363636
+initial_training,momentum_5,5,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),11500,249,0.021652173913043478
+initial_training,momentum_20,20,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,momentum_60,60,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,volatility_20,20,日收益样本标准差,factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,volatility_60,60,日收益样本标准差,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,downside_volatility_20,20,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,downside_volatility_60,60,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,max_drawdown_20,20,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,max_drawdown_60,60,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,beta_60,60,个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,correlation_60,60,同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),11500,2250,0.1956521739130435
+initial_training,idiosyncratic_volatility_60,60,带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,momentum_5_rank,5,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),11500,249,0.021652173913043478
+initial_training,momentum_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,momentum_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,volatility_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,downside_volatility_20_rank,20,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,downside_volatility_60_rank,60,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,max_drawdown_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),11500,852,0.07408695652173913
+initial_training,max_drawdown_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,beta_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+initial_training,correlation_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),11500,2250,0.1956521739130435
+initial_training,idiosyncratic_volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),11500,2090,0.1817391304347826
+out_of_sample,momentum_5,5,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),22500,27,0.0012
+out_of_sample,momentum_20,20,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,momentum_60,60,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,volatility_20,20,日收益样本标准差,factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,volatility_60,60,日收益样本标准差,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,downside_volatility_20,20,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,downside_volatility_60,60,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,max_drawdown_20,20,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,max_drawdown_60,60,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,beta_60,60,个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,correlation_60,60,同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,idiosyncratic_volatility_60,60,带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,momentum_5_rank,5,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),22500,27,0.0012
+out_of_sample,momentum_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,momentum_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,volatility_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,downside_volatility_20_rank,20,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,downside_volatility_60_rank,60,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,max_drawdown_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),22500,274,0.012177777777777777
+out_of_sample,max_drawdown_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,beta_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,correlation_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),22500,855,0.038
+out_of_sample,idiosyncratic_volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),22500,855,0.038
+outside_archive,momentum_5,5,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),500,0,0.0
+outside_archive,momentum_20,20,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,momentum_60,60,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,volatility_20,20,日收益样本标准差,factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,volatility_60,60,日收益样本标准差,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,downside_volatility_20,20,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,downside_volatility_60,60,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,max_drawdown_20,20,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,max_drawdown_60,60,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,beta_60,60,个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,correlation_60,60,同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,idiosyncratic_volatility_60,60,带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,momentum_5_rank,5,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),500,0,0.0
+outside_archive,momentum_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,momentum_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,volatility_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,downside_volatility_20_rank,20,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,downside_volatility_60_rank,60,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,max_drawdown_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),500,24,0.048
+outside_archive,max_drawdown_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,beta_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,correlation_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),500,50,0.1
+outside_archive,idiosyncratic_volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),500,50,0.1
+validation,momentum_5,5,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),12000,223,0.018583333333333334
+validation,momentum_20,20,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,momentum_60,60,复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,volatility_20,20,日收益样本标准差,factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,volatility_60,60,日收益样本标准差,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,downside_volatility_20,20,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,downside_volatility_60,60,"sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,max_drawdown_20,20,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,max_drawdown_60,60,包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,beta_60,60,个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,correlation_60,60,同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),12000,723,0.06025
+validation,idiosyncratic_volatility_60,60,带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,momentum_5_rank,5,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),12000,223,0.018583333333333334
+validation,momentum_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,momentum_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；复利连乘 ∏(1+r)−1,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,volatility_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；日收益样本标准差,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,downside_volatility_20_rank,20,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,downside_volatility_60_rank,60,"当月500只B级池中可得值的百分位排名，平秩取平均；sqrt(mean(min(r,0)^2))，目标为零日收益",factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,max_drawdown_20_rank,20,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),12000,326,0.027166666666666665
+validation,max_drawdown_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；包含起点净值1的最大回撤幅度，非负,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,beta_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；个股收益与指数协方差除以指数方差,factor_cutoff_date (previous trading day close),12000,624,0.052
+validation,correlation_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；同窗日收益 Pearson 相关系数,factor_cutoff_date (previous trading day close),12000,723,0.06025
+validation,idiosyncratic_volatility_60_rank,60,当月500只B级池中可得值的百分位排名，平秩取平均；带截距市场模型残差 sqrt(SSE/(n−2)),factor_cutoff_date (previous trading day close),12000,624,0.052
